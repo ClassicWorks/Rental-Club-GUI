@@ -1,0 +1,35 @@
+[
+  {
+    "type": "Desktop",
+    "gpu": "RTX 4090",
+    "id": "I001",
+    "name": "Gaming",
+    "pricePerDay": 500.0,
+    "status": "AVAILABLE",
+    "cpu": "Intel i9",
+    "ram": 16,
+    "storage": 256
+  },
+  {
+    "type": "Laptop",
+    "batteryLife": 8,
+    "id": "I002",
+    "name": "Mac Book",
+    "pricePerDay": 450.0,
+    "status": "AVAILABLE",
+    "cpu": "M4",
+    "ram": 8,
+    "storage": 256
+  },
+  {
+    "type": "Desktop",
+    "gpu": "RTX 4090",
+    "id": "I003",
+    "name": "Gaming Beast",
+    "pricePerDay": 500.0,
+    "status": "RENTED",
+    "cpu": "Inteli i9",
+    "ram": 32,
+    "storage": 512
+  }
+]
